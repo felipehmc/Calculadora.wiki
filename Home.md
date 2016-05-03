@@ -1,0 +1,5 @@
+# Funcionamento   
+O usuário clica nos números e nas operações (+, -, /, x) para realizar um cálculo. Caso o usuário digite a operação ou o segundo número errado, ele pode clicar no botão 'CE' e tanto a operação quanto o segundo número serão apagados. Existe o botão 'Bsp' para que o usuário delete um dígito que ele colocou se assim o quiser. Também há os botões '+-' e 'Clr', que servem, respectivamente, para mudar o sinal do número no visor e para reiniciar a calculadora. Na interface da calculadora, também se encontram os menus 'Calculadora' (com submenu 'Sair'), 'Editar' (com submenus 'Copiar' e 'Colar'), 'Propriedades' (o qual permite que a pessoa veja informações a respeito da criação da calculadora) e 'Sair'.
+
+#Vídeo
+O vídeo do projeto está disponibilizado no link https://youtu.be/weFFJlEJO9A
